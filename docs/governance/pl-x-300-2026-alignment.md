@@ -38,6 +38,19 @@ Cerințele-cheie, așa cum au fost comunicate public:
 - **Programul pilot instituțional (#26) nu a pornit** — fără un partener real, modelul de adopție pe patru niveluri rămâne neverificat empiric.
 - **Cerințele de „standarde minime" din amendamentele Senatului** nu au un corespondent public explicit în sistem.digital — nu știm exact ce prag minim va cere legea, deci nu putem confirma dacă nivelul actual al proiectului l-ar satisface.
 
+## Precedent regional: Modelul Unitar de Design al R. Moldova
+
+SUDD nu ar fi un experiment fără precedent în regiune. Republica Moldova are deja, în vigoare, exact genul de mandat pe care SUDD îl propune pentru România: **Modelul Unitar de Design (MUD)**, instituit prin Hotărârea Guvernului nr. 677/2025 și aprobat prin Ordinul directoarei Agenției de Guvernare Electronică (AGE) nr. 3005-094 din 29.10.2025. Verificat direct pe `mud.egov.md` și `egov-moldova.github.io/egov4dev` (printr-un agent de browser, nu doar din memorie), nu dintr-o sursă secundară:
+
+- **e declarat oficial obligatoriu pentru proiectele de stat** — FAQ-ul propriu spune explicit „its use is mandatory for state projects"; pentru proiecte private sau comerciale rămâne opțional, doar recomandat;
+- acoperă aceleași categorii ca sistem.digital — tokeni de design, componente UI, tipografie, culori, spațiere — distribuite prin fișier Figma, catalog interactiv **Storybook** (atât HTML, cât și Blazor — pentru stack-ul .NET legacy al instituțiilor moldovenești) și pachet npm;
+- guvernanța blochează explicit anumite elemente de la personalizare instituțională — „structura de bază, paleta guvernamentală, tipografia, dimensiunile standard ale componentelor și **pattern-urile de accesibilitate**" nu pot fi modificate de instituțiile care îl adoptă, doar culorile secundare/accent și conținutul;
+- e administrat de aceeași agenție (AGE) care administrează și restul ecosistemului eGov Moldova — MPass (autentificare), MSign (semnătură), MPay (plăți), MConnect (interoperabilitate) ș.a. — adică Moldova a construit sub un singur acoperiș instituțional exact ce România tratează prin două inițiative legislative distincte, SUDD (standard vizual) și AMU (infrastructură/interoperabilitate).
+
+**Diferența care contează pentru sistem.digital**: MUD e un sistem _închis_, nu deschis. Vizualizarea în Figma e „Direct Guest access", dar editarea cere completarea unui formular de acces; codul sursă stă pe un GitLab intern care cere cont, nu pe un repository public; coordonarea schimbărilor se face printr-un e-mail către o echipă dedicată (răspuns garantat în maximum 10 zile lucrătoare), nu printr-un proces RFC public cu registru de decizii. N-am găsit nicio mențiune publică a unei ținte WCAG explicite (doar limbaj generic despre accesibilitate), spre deosebire de ținta noastră declarată și testată automat, WCAG 2.2 A/AA.
+
+Pentru dosarul legislativ, concluzia utilă e dublă: (1) un mandat similar SUDD chiar funcționează administrativ într-un stat vecin, cu structură instituțională comparabilă — nu e un salt în necunoscut; (2) sistem.digital, fiind deschis de la început (cod public, guvernanță publică, RFC-uri publice), ar fi un punct de plecare mai ușor de auditat extern și de contribuit la el decât modelul moldovenesc, dacă SUDD ar alege o abordare similară de standard administrat central.
+
 ## Notă — Aplicația Mobilă Unică (AMU) rămâne relevantă separat
 
 AMU (adoptată de Senat pe 29 iunie 2026, tot a aceluiași inițiator) cere servicii publice digitale complete printr-un punct unic de acces și un portal web unitar, administrate de ADR. E o lege de arhitectură și interoperabilitate a platformelor, nu una de standard vizual — dar orice implementare a AMU va avea nevoie, practic, de exact tipul de componente și pattern-uri pe care SUDD le-ar reglementa formal. Cele două propuneri sunt complementare, nu concurente; sistem.digital rămâne relevant tehnic pentru amândouă, din motive diferite.
