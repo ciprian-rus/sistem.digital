@@ -247,26 +247,26 @@ importers:
         specifier: '>=0.1.0-alpha.0 <1.0.0'
         version: 0.1.0-alpha.0
       next:
-        specifier: 'catalog:'
+        specifier: 16.5.3
         version: 16.5.3(@playwright/test@1.61.1)(@types/node@24.13.3)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       react:
-        specifier: 'catalog:'
+        specifier: 19.2.7
         version: 19.2.7
       react-dom:
-        specifier: 'catalog:'
+        specifier: 19.2.7
         version: 19.2.7(react@19.2.7)
     devDependencies:
       '@types/node':
-        specifier: 'catalog:'
+        specifier: 24.13.3
         version: 24.13.3
       '@types/react':
-        specifier: 'catalog:'
+        specifier: 19.2.17
         version: 19.2.17
       '@types/react-dom':
-        specifier: 'catalog:'
+        specifier: 19.2.3
         version: 19.2.3(@types/react@19.2.17)
       typescript:
-        specifier: 'catalog:'
+        specifier: 5.9.3
         version: 5.9.3
 
   starters/wordpress:
