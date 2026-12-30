@@ -48,6 +48,10 @@ overrides:
   # 3.3.17 patched the original report, but a later revision lowered the floor
   # to 3.3.18 - pulled in transitively via postcss.
   'postcss>nanoid': 3.3.18
+  # GHSA-m6qr-m48x-3xhh (cross-spawn: command injection on Windows when the
+  # command isn't a plain program name or path). 7.1.1 is the patched floor;
+  # pulled in transitively via @changesets/cli and eslint's dependency chains.
+  cross-spawn: 7.1.2
 
 # pnpm 11 blocks dependency build scripts unless they are explicitly reviewed.
 # sharp is required by Next.js for production image processing.
